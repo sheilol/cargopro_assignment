@@ -36,3 +36,8 @@ Dependencies
 3. firebase_core
 
 4. firebase_auth
+
+## Test Phone Number and OTP
+
+Phone Number: +912222222222
+OTP: 222222
